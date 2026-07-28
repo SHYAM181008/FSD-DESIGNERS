@@ -1,0 +1,252 @@
+*{
+    margin: 0;
+    padding: 0;
+    height: 0;
+    
+}
+
+body{
+    height: 100px;
+    width: 1800px;
+    background-color: black;
+}
+.box{
+    width: 2600px;
+    background-color: rgba(0, 0, 0, 0.514);
+    height: 100px;
+    position: fixed;
+    z-index: 1;
+
+
+}
+
+nav{
+    margin-left: 800px;
+    padding-left: 350px;
+}
+a{ 
+    display: inline-block;
+    color:white;
+    text-decoration: none;
+    padding-left: 20px;
+    
+
+  
+}
+a:hover{
+    color:gold ;
+}
+h1{
+    color: gold;
+    display: inline-block;
+    
+}
+.box2 h6{
+    margin-top: 20px;
+    padding-bottom: 30px;
+    color: gold;
+    
+}
+.box2 h1{
+    color: white;
+}
+.box2 p{
+    color: white;
+}
+.box2{
+    padding-top: 100px;
+    padding-bottom: 50px;
+    padding-left: 30px;
+    height: 300px;
+    
+    
+}
+.box2 h6{
+    font-family: sans-serif;
+    letter-spacing: 10px;
+}
+.box5{
+    text-align: center;
+    background-color: #896a06;
+}
+.box5 h3{
+    color: white;
+    font-size: 30px;
+}
+.box6{
+    height: 290px;
+     width: 280px;
+    border: solid black;
+    display: inline-block;
+     border-radius: 20px;
+       background-color: rgb(39, 38, 38);
+
+}
+.box7{
+     height: 290px;
+     width: 280px;
+    border: solid black;
+      margin-left: 300px;
+    display: inline-block;
+     border-radius: 20px;
+       background-color: rgb(39, 38, 38);
+}
+.box8{
+     height: 290px;
+      width: 280px;
+        margin-left: 300px;
+    border: solid black;
+    display: inline-block;
+    border-radius: 20px;
+      background-color: rgb(39, 38, 38);
+}
+img{
+    height: 150px;
+    width: 275px;
+    background-size: cover;
+     border-radius: 20px;
+     
+
+    
+}
+.box6 h3{
+    color: gold;
+    font-size: 20px;
+}
+.box7 h3{
+    color: gold;
+    font-size: 20px;
+}
+.box8 h3{
+    color: gold;
+    font-size: 20px;
+}
+p{ 
+    color: white;
+    margin-top: 50px;
+    font-size: 15px;
+}
+
+.image-btn1{
+    position: absolute;
+    right: 350px;
+    margin-bottom: 90px;
+
+ height: 40px;
+    padding: 12px 20px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+.image-btn2{
+    position: absolute;
+    right: 650px;
+    /* top: 100%; */
+margin-bottom: 260px;
+
+    padding: 12px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 25px;
+
+    font-weight: bold;
+    height: 40px;
+}
+.har{
+    padding-top: 160px;
+    color: gold;
+}
+
+.image-btn{
+    position: absolute;
+    right: 950px;
+    /* top: 100%; */
+margin-bottom: 250px;
+    padding: 12px 20px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 25px;
+   
+    font-weight: bold;
+     height: 40px;
+}
+
+
+.image-btn:hover {
+    background: white;
+}
+.image-btn1:hover {
+    background: white;
+}
+.image-btn2:hover {
+    background: white;
+}
+.portfolio-card1{
+    height: 290px;
+    width: 300px;
+    background: #313030;
+    padding: 50px;
+    border-radius: 15px;
+    display:inline-block;
+    margin-left: 200px;
+    margin-right: 200px;
+    
+}
+.portfolio-card2{
+    height: 290px;
+    width: 300px;
+    background: #313030;
+    padding: 50px;
+    border-radius: 15px;
+    display:inline-block;
+    margin-right: 200px;
+    
+}
+.portfolio-card3{
+    height: 290px;
+    width: 300px;
+    background: #313030;
+    padding: 50px;
+    border-radius: 15px;
+    display:inline-block;
+    margin-top: 100px;
+    
+}
+.portfolio-card1:active{
+    box-shadow: 0 0 10px white;
+    
+}
+.portfolio-card h2{
+    color: #D4AF37;
+    margin-top: 190px;
+    
+}
+.portfolio-card1 h2{
+    margin-top: 160px;
+     color: #D4AF37;
+}
+.portfolio-card2 h2{
+    margin-top: 160px;
+     color: #D4AF37;
+}
+.portfolio-card1 p{
+    color: white;
+    
+}
+.d2{
+    height: 200px;
+    width: 1800px;
+
+    text-align: center;
+}
+.line{
+     width: 200px;
+    height: 3px;
+    background: linear-gradient(to right,transparent, #D4AF37,transparent);
+    margin-left: 800px;
+    margin-top: 15px;
+}

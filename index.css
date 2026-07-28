@@ -1,0 +1,257 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(25, 25, 25);
+    height: 100px;
+    width: 100vw;
+    align-items: center;
+}
+a{
+    font-size: 20px;
+    text-decoration: none;
+    color: rgb(219, 210, 210);
+    margin-left: 20px;
+    margin-right: 50px;
+}
+body{
+    background-color: black;
+}
+h1{
+    color: rgb(255, 198, 55);
+    font-size: 25px;
+    margin-left: 30px;
+}
+.box3{
+    color:rgb(218, 170, 48);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 70px;
+    margin-left: 30px;
+}
+.box2 >h1 {
+    color:white;
+    font-size: 40px;
+}
+.box4{
+    color: rgb(190, 185, 185);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 30px;
+}
+.box5{
+    background-color:rgb(28, 28, 28) ;
+    padding-bottom: 50px;
+}
+.box5 > button{
+    height: 50px;
+    width: 150px;
+    border-radius: 50px;
+    background-color: rgb(250, 216, 24);
+    margin-left: 30px;
+}
+.box5 > h1{
+    color: white;
+    text-align: center;
+    font-size: 35px;
+}
+.des{
+    width: 100px;
+    height: 4px;
+    border-radius:95%;
+    background-color: gold;
+    margin-left: 800px;
+    background: linear-gradient(to right,transparent, #D4AF37,transparent);
+}
+.box11{
+    color: rgb(190, 185, 185);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-indent: 500px;
+}
+.box7 {
+    color: white;
+    text-align: center;
+    font-size: 35px;
+}
+.box8{
+    height: 280px;
+     width: 280px;
+    border: solid black;
+    background-color: rgb(28, 28, 28);
+    display: inline-block;
+     border-radius: 20px;
+       margin: 30px 140px;
+}
+.box9{ height: 280px;
+     width: 280px;
+    border: solid black;
+      margin: 30px;
+    display: inline-block;
+     border-radius: 20px;
+         background-color: rgb(28, 28, 28);
+         margin: 30px 120px;
+}
+.box10{
+     height: 280px;
+      width: 280px;
+        margin: 30px;
+    border: solid black;
+    display: inline-block;
+    border-radius: 20px;
+        background-color: rgb(28, 28, 28);
+        margin: 30px 120px;
+}
+img{
+    height: 150px;
+    width: 275px;
+    background-size: cover;
+     border-radius: 20px;
+
+    
+}
+.box8 h3{
+    color: gold;
+    font-size: 20px;
+}
+.box9 h3{
+    color: gold;
+    font-size: 20px;
+}
+.box10 h3{
+    color: gold;
+    font-size: 20px;
+}
+p{ 
+    color: white;
+    font-size: 15px;
+}
+.box12{
+    
+    text-align: center;
+    padding: 20px;
+}
+
+.box12{
+    
+    text-align: center;
+    padding: 30px;
+    height: 350px;
+}
+
+.box12 h1{
+    color: white;
+
+}
+
+.box21,
+.box14,
+.box15,
+.box16{
+    display: inline-block;
+    vertical-align: top;
+    margin: 50px 40px;
+}
+
+.box21 img,
+.box14 img,
+.box15 img,
+.box16 img{
+    width: 250px;
+    height: 180px;
+    border-radius: 15px;
+}
+.box21 img:hover{
+      box-shadow: 0 0 10px white;
+    
+}
+.box14 img:hover{
+      box-shadow: 0 0 10px white;
+    
+}
+.box15 img:hover{
+      box-shadow: 0 0 10px white;
+    
+}
+.box16 img:hover{
+      box-shadow: 0 0 10px white;
+    
+}
+.box18{
+    height: 250px;
+    background-color: rgb(28, 28, 28);
+    
+}
+.box18 h1{
+    margin-left: 50px;
+    text-align: center;
+    color: white;
+}
+.b1{
+    display: inline-block;
+    color: white;
+    padding: 20px;
+    background-color: rgb(52, 52, 51);
+     margin: 20px;
+     border-radius: 5px;
+     margin-left: 530px;
+}
+
+.b2{
+    display: inline-block;
+    color: white;
+    padding: 20px;
+    background-color: rgb(56, 56, 54);
+     margin: 20px;
+      border-radius: 5px;
+}
+
+.b3{
+    display: inline-block;
+    color: white;
+    padding: 23px;
+    background-color: rgb(62, 60, 60);
+     margin: 20px;
+      border-radius: 5px;
+}
+
+.b4{
+    display: inline-block;
+    color: white;
+   padding: 20px;
+    background-color: rgb(59, 59, 57);
+    margin: 20px;
+     border-radius: 5px;
+}
+.b1:hover{
+    box-shadow: 0 0 10px white;
+}
+.b2:hover{
+    box-shadow: 0 0 10px white;
+}
+.b3:hover{
+    box-shadow: 0 0 10px white;
+}
+.b4:hover{
+    box-shadow: 0 0 10px white;
+}
+.box19{
+    height: 300px;
+    background-color: rgb(14, 14, 14);
+}
+.box19 h1{
+    margin-left: 760px;
+    color: white;
+}
+.box19 p{
+    text-align: center;
+}
+.box20 p{
+    color: gold;
+    text-align: center;
+    font-size: 18px;
+}
+.box22{height: 200px;
+}
+.box22 h1{
+    margin-left: 750px;
+}
+.box22 p{
+    text-align: center;
+}
